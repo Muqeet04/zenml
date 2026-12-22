@@ -204,7 +204,8 @@ jobs:
           node -e 'require("jsdom")'
           node src/zenml_mcp/ui/mcp-kit/sync-kit.mjs --check \
             src/zenml_mcp/ui/dag-inspector/index.html \
-            src/zenml_mcp/ui/stack-explorer/index.html
+            src/zenml_mcp/ui/stack-explorer/index.html \
+            src/zenml_mcp/ui/model-control-plane/index.html
       - name: Run unit tests
         run: |
           bash scripts/test-coverage-xml.sh unit default "${SHARD_COUNT}" "${SHARD}"
